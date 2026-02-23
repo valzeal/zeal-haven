@@ -1,0 +1,37 @@
+# Node.js dependencies
+node_modules/
+# Environment variables
+.env
+# Logs
+logs/
+# Build output
+build/
+# Test coverage
+coverage/
+# IDE files
+.vscode/
+.idea/
+# Local configuration
+config/local/
+# Cache
+.cache/
+# OS files
+.DS_Store
+Thumbs.db
+# Production secrets
+secret*
+private.key
+cert.pem
+# Session data
+sessions/
+# Temporary files
+*.tmp
+*.temp
+# Backup files
+*.bak
+# Database files
+*.db
+*.sqlite
+# Configuration files with secrets
+*.config.js
+*.config.json
